@@ -29,7 +29,7 @@ param(
   [string]$NasHost,
 
   [ValidatePattern('^(?!-)[A-Za-z0-9._-]+$')]
-  [string]$NasUser = 'admin',
+  [string]$NasUser = 'tyler',
 
   [ValidateRange(1, 65535)]
   [int]$NasPort = 34,
